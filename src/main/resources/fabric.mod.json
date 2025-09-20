@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "ultimatewarfaremod",
+	"version": "${version}",
+	"name": "Ultimate Warfare Mod",
+	"description": "This mod is too good with weapons and fun in big and own servers. just check it out and you will be loving it!!",
+	"authors": [
+		"godgiftman"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/Godgiftman/Fabric-UltimateWarfare-1.21.8"
+	},
+	"license": "MIT",
+	"icon": "assets/ultimatewarfaremod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.godgiftman.ultimatewarfaremod.UltimateWarfareMod"
+		],
+		"fabric-datagen": [
+			"net.godgiftman.ultimatewarfaremod.UltimateWarfareModDataGenerator"
+		],
+      "client": [
+        "net.godgiftman.ultimatewarfaremod.UltimateWarfareModClient"
+      ]
+	},
+	"mixins": [
+		"ultimatewarfaremod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
